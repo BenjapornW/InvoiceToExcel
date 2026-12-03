@@ -30,11 +30,16 @@ Manual trigger → Process invoices (AI Builder) → Add a row into a table (Exc
 ## 🛠️ Setup
 
 1. Create `Invoice_Processing.xlsx` and add the five headers above.
+![OneDrive](img/onedrive.png)
 2. Select the headers and turn them into a table (Insert > Table), then name it `InvoiceTable`.
 3. In Power Automate, create an instant cloud flow with a manual trigger.
+![Manually trigger a flow](img/ManuallyTriggerAFlow.png)
 4. Add the **Process invoices** action (AI Builder).
-5. Add **Excel (One Drive) > Add a row into a table**, choose the file and table, and map the fields using the table above.
-6. Save, then select **Test** to run it with a sample invoice.
+![AI Builder Process Invoice](img/AI%20Builder_ProcessInvoice.png)
+6. Add **Excel (One Drive) > Add a row into a table**, choose the file and table, and map the fields using the table above.
+![Add a row into a table](img/AddARowIntoATable.png)
+7. Save, then select **Test** to run it with a sample invoice.
+![Test the flow](img/Test.png)
 
 ## ▶️ Usage
 
