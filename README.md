@@ -46,7 +46,7 @@ Manual trigger → Process invoices (AI Builder) → Add a row into a table (Exc
 1. Open the flow in Power Automate and select **Run**.
 2. Provide an invoice file.
 3. Open `Invoice_Processing.xlsx` to see the new row.
-
+![Excel result](img/Excel.png)
 ## 🩺 Troubleshooting
 
 - **Table not found:** Make sure the range is formatted as a table named `InvoiceTable`.
@@ -62,5 +62,5 @@ Manual trigger → Process invoices (AI Builder) → Add a row into a table (Exc
 
 ## 🧰 Tech Stack
 
-Power Automate, AI Builder, Excel Online (Business), OneDrive or SharePoint
+Power Automate, AI Builder, Excel , OneDrive or SharePoint
 
